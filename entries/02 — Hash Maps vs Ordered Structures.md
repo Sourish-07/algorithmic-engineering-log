@@ -1,4 +1,4 @@
-# Hash Maps vs Ordered Structures in Low-Latency Pipelines
+# Hash Maps vs Ordered Structures in Low-Latency Pipelines (August 2–6, 2025)
 
 ## Freshman Perspective / What I Actually Learned
 

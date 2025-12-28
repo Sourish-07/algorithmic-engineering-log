@@ -1,4 +1,4 @@
-# When Dynamic Programming Became Too Expensive to Maintain
+# When Dynamic Programming Became Too Expensive to Maintain (November 9–15, 2025)
 
 ## Freshman Perspective / What I Actually Learned
 

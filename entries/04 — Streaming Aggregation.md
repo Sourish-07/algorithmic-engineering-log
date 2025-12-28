@@ -1,4 +1,4 @@
-# Streaming Aggregation Under Resource Constraints
+# Streaming Aggregation Under Resource Constraints (September 14–19, 2025)
 
 ## Freshman Perspective / What I Actually Learned
 

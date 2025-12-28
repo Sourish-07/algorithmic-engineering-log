@@ -25,3 +25,6 @@ Each entry follows the same basic format:
 5. **What I took away** — a general lesson that applies beyond the specific project  
 
 The examples come from quantitative backtesting, data pipelines, modeling workflows, and hackathon systems.
+
+## Timeline
+Entries written incrementally between July and November 2025 while working on quantitative research, systems projects, and hackathon builds.

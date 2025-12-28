@@ -1,4 +1,4 @@
-# Sliding Window Backtests and the Illusion of Local Optimality
+# Sliding Window Backtests and the Illusion of Local Optimality (July 8–12, 2025)
 
 ## Freshman Perspective / What I Actually Learned
 At my current level, I’m still learning what makes a model reliable versus just impressive on paper. What surprised me here was how much results could change just by shifting the window slightly. Nothing about the code felt wrong, but the outputs kept jumping around.

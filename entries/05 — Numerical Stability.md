@@ -1,4 +1,4 @@
-# Numerical Stability in Matrix-Heavy Workflows
+# Numerical Stability in Matrix-Heavy Workflows (October 6–11, 2025)
 
 ## Freshman Perspective / What I Actually Learned
 

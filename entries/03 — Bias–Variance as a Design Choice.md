@@ -1,4 +1,4 @@
-# Bias–Variance as an Algorithmic Design Problem
+# Bias–Variance as an Algorithmic Design Problem (August 26–30, 2025)
 
 ## Freshman Perspective / What I Actually Learned
 
