@@ -1,31 +1,27 @@
 # Algorithmic Engineering Log
 
-This repository documents algorithmic decisions made while building quantitative systems, research experiments, and technical infrastructure.
+This repository is a personal log of algorithmic decisions I made while working on quantitative research, systems projects, and data-heavy applications.
 
-Rather than focusing on textbook implementations or competitive programming drills, these notes examine situations where standard algorithms introduced instability, excessive complexity, or hidden assumptions. Each entry describes a concrete system context, the algorithmic tension encountered, and the tradeoff that ultimately shaped the design.
+Instead of focusing on textbook implementations or competitive programming drills, these notes document situations where standard algorithms behaved poorly in practice introducing instability, unnecessary complexity, or hidden assumptions once they were placed inside real systems.
 
-The goal is not to present optimal solutions, but to make algorithmic compromises explicit. In real-world systems, performance, robustness, interpretability, and maintainability cannot all be maximized simultaneously. These logs capture how those tradeoffs surfaced in practice.
+Each entry comes from something I was actively building or testing. I describe what I tried first, why it seemed reasonable, what broke or behaved unexpectedly, and what tradeoff I ultimately accepted to move forward.
 
-## Structure
+The goal is not to present “optimal” solutions. In real systems, accuracy, robustness, interpretability, performance, and maintainability pull in different directions. These notes capture how those tradeoffs surfaced while I was actually working through them.
 
-Each entry follows the format below:
+## Note on Perspective
 
-1. **Context** — the system or project where the issue arose  
-2. **Naive Approach** — the initial algorithmic choice  
-3. **Algorithmic Tension** — where it failed or broke down  
-4. **Tradeoff Decision** — what was changed and why  
-5. **General Insight** — a transferable lesson
+These entries reflect my understanding as a first-year CS student learning through building systems rather than formal coursework. They are not claims of mastery, but my reflections on situations where simple algorithmic ideas behaved differently than I expected.
 
-Entries draw from quantitative research, backtesting pipelines, data systems, and hackathon projects.
+The goal is to document intuition gained from experimentation, not to present solutions.
 
-## Scope
+## How the entries are structured
 
-Topics include:
-- Sliding window analysis and temporal instability
-- Data structure tradeoffs in low-latency systems
-- Bias–variance viewed through algorithmic decisions
-- Streaming aggregation under resource constraints
-- Numerical stability in matrix-heavy workflows
-- Approximation vs optimality in decision procedures
+Each entry follows the same basic format:
 
-This log is intentionally concise and reflective, prioritizing judgment over implementation detail.
+1. **Context** — what I was building or experimenting with  
+2. **Initial approach** — the algorithmic choice that seemed natural at first  
+3. **Where it broke down** — instability, scaling issues, or unintended behavior  
+4. **What I changed** — the compromise I made and why  
+5. **What I took away** — a general lesson that applies beyond the specific project  
+
+The examples come from quantitative backtesting, data pipelines, modeling workflows, and hackathon systems.
